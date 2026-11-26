@@ -1,0 +1,4 @@
+com\plazoleta\mensajeria\infrastructure\in\rest\NotificationController.class
+com\plazoleta\mensajeria\domain\spi\INotificationSenderPort.class
+com\plazoleta\mensajeria\infrastructure\out\sms\SmsProviderAdapter.class
+com\plazoleta\mensajeria\MsMensajeriaApplication.class

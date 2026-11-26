@@ -1,0 +1,9 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: ms-trazabilidad
+  data:
+    mongodb:
+      uri: mongodb://root:root@localhost:27017/plazoleta_trazabilidad?authSource=admin

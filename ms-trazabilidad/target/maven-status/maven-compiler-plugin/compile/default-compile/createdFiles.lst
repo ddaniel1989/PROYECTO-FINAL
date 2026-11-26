@@ -1,0 +1,6 @@
+com\plazoleta\trazabilidad\infrastructure\in\rest\TraceabilityController.class
+com\plazoleta\trazabilidad\domain\usecase\TraceabilityService.class
+com\plazoleta\trazabilidad\infrastructure\out\mongo\ITraceabilityRepository.class
+com\plazoleta\trazabilidad\MsTrazabilidadApplication.class
+com\plazoleta\trazabilidad\domain\model\TraceabilityLog$TraceabilityLogBuilder.class
+com\plazoleta\trazabilidad\domain\model\TraceabilityLog.class

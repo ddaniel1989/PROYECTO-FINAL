@@ -1,0 +1,23 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: ms-plazoleta
+  datasource:
+    url: jdbc:mysql://localhost:3308/plazoleta_core?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+
+services:
+  usuarios-url: http://localhost:8081
+  trazabilidad-url: http://localhost:8083
+  mensajeria-url: http://localhost:8084

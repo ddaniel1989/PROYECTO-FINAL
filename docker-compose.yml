@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  mysql-users:
+    image: mysql:8.0
+    container_name: plazoleta-mysql-users
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: plazoleta_users
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_users_data:/var/lib/mysql
+
+  mysql-plazoleta:
+    image: mysql:8.0
+    container_name: plazoleta-mysql-core
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: plazoleta_core
+    ports:
+      - "3308:3306"
+    volumes:
+      - mysql_core_data:/var/lib/mysql
+
+  mongodb-trazabilidad:
+    image: mongo:6.0
+    container_name: plazoleta-mongo-trace
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: root
+      MONGO_INITDB_DATABASE: plazoleta_trazabilidad
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_trace_data:/data/db
+
+volumes:
+  mysql_users_data:
+  mysql_core_data:
+  mongo_trace_data:
